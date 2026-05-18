@@ -1,0 +1,9 @@
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/uninstall.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/tdk30_arena_uninstall.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/test.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/edit_cache.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/rebuild_cache.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/list_install_components.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/install.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/install/local.dir
+/home/xian208/tdk30_ws/build/tdk30_arena/CMakeFiles/install/strip.dir

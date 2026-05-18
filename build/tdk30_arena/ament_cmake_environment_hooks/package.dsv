@@ -1,0 +1,4 @@
+source;share/tdk30_arena/local_setup.bash
+source;share/tdk30_arena/local_setup.dsv
+source;share/tdk30_arena/local_setup.sh
+source;share/tdk30_arena/local_setup.zsh

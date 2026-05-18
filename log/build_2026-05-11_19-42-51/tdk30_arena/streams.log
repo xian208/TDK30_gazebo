@@ -1,0 +1,26 @@
+[0.009s] Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+[0.043s] Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+[0.054s] Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena
+[0.062s] -- Install configuration: ""
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes/arena_dimensions.stl
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/worlds
+[0.062s] -- Installing: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/worlds/tdk30.sdf
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/launch
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/launch/arena.launch.py
+[0.062s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/package_run_dependencies/tdk30_arena
+[0.063s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/parent_prefix_path/tdk30_arena
+[0.063s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/ament_prefix_path.sh
+[0.063s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/ament_prefix_path.dsv
+[0.063s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/path.sh
+[0.064s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/path.dsv
+[0.064s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.bash
+[0.065s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.sh
+[0.065s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.zsh
+[0.065s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.dsv
+[0.065s] -- Installing: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/package.dsv
+[0.065s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/packages/tdk30_arena
+[0.066s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/cmake/tdk30_arenaConfig.cmake
+[0.066s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/cmake/tdk30_arenaConfig-version.cmake
+[0.066s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/package.xml
+[0.066s] Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena

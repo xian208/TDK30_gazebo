@@ -1,0 +1,8 @@
+source;share/tdk30_arena/hook/cmake_prefix_path.ps1
+source;share/tdk30_arena/hook/cmake_prefix_path.dsv
+source;share/tdk30_arena/hook/cmake_prefix_path.sh
+source;share/tdk30_arena/local_setup.bash
+source;share/tdk30_arena/local_setup.dsv
+source;share/tdk30_arena/local_setup.ps1
+source;share/tdk30_arena/local_setup.sh
+source;share/tdk30_arena/local_setup.zsh

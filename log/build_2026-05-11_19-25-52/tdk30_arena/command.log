@@ -1,0 +1,4 @@
+Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena
+Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena

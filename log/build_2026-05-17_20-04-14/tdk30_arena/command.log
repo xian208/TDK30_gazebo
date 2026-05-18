@@ -1,0 +1,4 @@
+Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena
+Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena

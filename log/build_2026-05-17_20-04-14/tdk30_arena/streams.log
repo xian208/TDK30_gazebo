@@ -1,0 +1,29 @@
+[0.006s] Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+[0.058s] Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': /usr/bin/cmake --build /home/xian208/tdk30_ws/build/tdk30_arena -- -j12 -l12
+[0.068s] Invoking command in '/home/xian208/tdk30_ws/build/tdk30_arena': /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena
+[0.074s] -- Install configuration: ""
+[0.074s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes
+[0.074s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes/ground_model.STL
+[0.074s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes/third_straw_rolls.STL
+[0.074s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes/third_pressing_strip.STL
+[0.074s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/meshes/third_v_slot.STL
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/worlds
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/worlds/tdk30.sdf
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/launch
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/launch/arena.launch.py
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/package_run_dependencies/tdk30_arena
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/parent_prefix_path/tdk30_arena
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/ament_prefix_path.sh
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/ament_prefix_path.dsv
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/path.sh
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/environment/path.dsv
+[0.075s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.bash
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.sh
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.zsh
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/local_setup.dsv
+[0.076s] -- Installing: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/package.dsv
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/ament_index/resource_index/packages/tdk30_arena
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/cmake/tdk30_arenaConfig.cmake
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/cmake/tdk30_arenaConfig-version.cmake
+[0.076s] -- Up-to-date: /home/xian208/tdk30_ws/install/tdk30_arena/share/tdk30_arena/package.xml
+[0.078s] Invoked command in '/home/xian208/tdk30_ws/build/tdk30_arena' returned '0': /usr/bin/cmake --install /home/xian208/tdk30_ws/build/tdk30_arena

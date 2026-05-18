@@ -1,0 +1,571 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <world name="tdk30_arena">
+
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <plugin
+      filename="libignition-gazebo-physics-system.so"
+      name="ignition::gazebo::systems::Physics">
+    </plugin>
+    <plugin
+      filename="libignition-gazebo-user-commands-system.so"
+      name="ignition::gazebo::systems::UserCommands">
+    </plugin>
+    <plugin
+      filename="libignition-gazebo-scene-broadcaster-system.so"
+      name="ignition::gazebo::systems::SceneBroadcaster">
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!-- 場地結構 -->
+    <model name="arena_dimensions">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/ground_model.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/ground_model.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 出發區 
+    <model name="start_zone">
+      <static>true</static>
+      <pose>0.0425 0.1825 0.001 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box><size>0.45 0.45 0.002</size></box>
+          </geometry>
+          <material><ambient>0 0.8 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+    -->
+
+    <!-- ===== 關卡一：成龍濕地 ===== -->
+    <model name="bamboo_basket">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_bamboo_basket.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_bamboo_basket.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="pen_holder">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_pen_holder.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_pen_holder.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>0.5 0.3 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="vase">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_vase.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_vase.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>0.8 0.6 0.8 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="chicken_doll">
+      <static>false</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.3</mass></inertial>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_chicken_doll.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_chicken_doll.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>1 0.9 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="swan_doll">
+      <static>false</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.3</mass></inertial>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_swan_doll.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_swan_doll.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>1 1 1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="emergency_center">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_emergency_center.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_emergency_center.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>1 0 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="floor_mats_gray">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_floor_mats_gray.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_floor_mats_gray.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>0.5 0.5 0.5 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="floor_mats_white">
+      <static>true</static>
+      <pose>0 0 0 1.578 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_floor_mats_white.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/first_floor_mats_white.STL</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+<!-- 關卡二：文蛤分級 -->
+    <model name="clam_pond">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_clam_pond.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_clam_pond.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.8 0.6 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="sieve">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_sieve.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_sieve.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.9 0.9 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="sieve_frame">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_sieve_frame.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/second_sieve_frame.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.9 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <!-- 關卡三：稻草卷堆放 -->
+    <model name="pressing_strip">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_pressing_strip.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_pressing_strip.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.5 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="vslot">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_v_slot.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_v_slot.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.7 0.7 0.7 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="straw_roll_11">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.7 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="straw_roll_12">
+      <static>true</static>
+      <pose>0 0.12 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.7 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="straw_roll_13">
+      <static>true</static>
+      <pose>0 0.24 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.7 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="straw_roll_14">
+      <static>true</static>
+      <pose>0 0.36 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.7 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="straw_roll_15">
+      <static>true</static>
+      <pose>0 0.48 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/third_straw_rolls.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.7 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <!-- 關卡四：北港迎媽祖 -->
+    <model name="gong_zhuo">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_gong_zhuo.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_gong_zhuo.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.5 0.2 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="fruit_table_1">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="fruit_table_2">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_2.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_2.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="fruit_table_3">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_3.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_fruit_table_3.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="board">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_board.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_board.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.2 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="plate_9">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.2</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_plate_9.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_plate_9.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.9 0.1 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="plate_8">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.2</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_plate_8.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_plate_8.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.9 0.1 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="pomelo">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.2</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_pomelo.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_pomelo.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.8 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="orange_1">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.15</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_orange_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_orange_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>1 0.5 0 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="orange_2">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.15</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_orange_2.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_orange_2.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>1 0.5 0 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="sugar_orange_1">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>1 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="sugar_orange_3">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_3.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_3.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>1 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="sugar_orange_4">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_4.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_sugar_orange_4.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>1 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="jiao_bei">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_jiao_bei.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_jiao_bei.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.6 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="wen_jiao">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>2.0</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_wen_jiao.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_wen_jiao.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.7 0.5 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="xiang_lu">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_lu.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_lu.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.7 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="xiang_4">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.05</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_4.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_4.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="xiang_5">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.05</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_5.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_5.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="xiang_6">
+      <static>false</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.05</mass></inertial>
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_6.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_xiang_6.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.8 0.6 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="zhi_jiao_xiang">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_zhi_jiao_xiang.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_zhi_jiao_xiang.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.5 0.3 0.1 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="triangular_pyramid_1">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_triangular_pyramid_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_triangular_pyramid_1.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.2 0.8 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <model name="triangular_pyramid_52">
+      <static>true</static>
+      <pose>0 0 0 1.5708 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_triangular_pyramid_52.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry></collision>
+        <visual name="visual"><geometry><mesh><uri>/home/xian208/tdk30_ws/src/tdk30_arena/meshes/fourth_triangular_pyramid_52.STL</uri><scale>0.001 0.001 0.001</scale></mesh></geometry><material><ambient>0.2 0.8 0.2 1</ambient></material></visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
+
